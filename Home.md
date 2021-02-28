@@ -1,4 +1,4 @@
-Welcome to the pyCoAn wiki!
+# Welcome to the pyCoAn wiki!
 
 Here you will find some information on how to run and use _pyCoAn_ as well as tutorials for more specific tasks. The interactive version is called by typing _coan_ on the command line. After some information about the underlying python and some configurations, you will get a prompt where you can type commands. When starting the program interactively, by default it will either create a logfile _.coan_ in the directory where it was started, or, if _.coan_ already exists, will append to the file. Occasionally, you may not want to create a _.coan_ file or append to it. In that case, you can call the interactive program without logging as _coan -nl_.
 
